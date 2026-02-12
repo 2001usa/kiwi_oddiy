@@ -30,3 +30,4 @@ logs.txt
 config.py
 *.bak
 *.log
+*.zip
